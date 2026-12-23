@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>中华道 · Zhonghua Dao — 四网总入口 / One Network, Four Boards</title>
+  <meta name="description" content="中华道、传媒、科技、医疗四网总入口：13 部 CC-BY-4.0 中英双语论文与书，《道德经》三版阅读本，《共振生场》旗舰论文，全部互链并指向 Zenodo 正式存档。">
+  <meta name="robots" content="index,follow">
+  <meta name="author" content="Lao Canglong">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="中华道 · 四网总入口">
+  <meta property="og:description" content="中华道为根，科技为证，医疗为用，传媒为桥。13 部论文与书，一张互相回链的网。">
+  <meta property="og:url" content="https://longtengchangan.github.io/">
+  <meta property="og:image" content="https://longtengchangan.github.io/dao-de-jing-zhonghua-dao/assets/cover-cn.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="中华道 · 四网总入口">
+  <meta name="twitter:description" content="中华道为根，科技为证，医疗为用，传媒为桥。13 部论文与书，一张互相回链的网。">
+  <link rel="canonical" href="https://longtengchangan.github.io/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "中华道 · 四网总入口",
+    "url": "https://longtengchangan.github.io/",
+    "description": "中华道、传媒、科技、医疗四网总入口，汇集 13 部 CC-BY-4.0 论文与书。",
+    "author": {
+      "@type": "Person",
+      "name": "Lao Canglong",
+      "alternateName": "老苍龙",
+      "identifier": "https://orcid.org/0009-0003-2222-8022"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "hasPart": [
+      {"@type": "WebPage", "name": "中华道文库", "url": "https://longtengchangan.github.io/zhonghuadao-papers/"},
+      {"@type": "WebPage", "name": "共振生场旗舰页", "url": "https://longtengchangan.github.io/resonant-field-generation/"},
+      {"@type": "WebPage", "name": "道德经三版阅读本", "url": "https://longtengchangan.github.io/dao-de-jing-zhonghua-dao/"}
+    ]
+  }
+  </script>
+  <style>
+    :root{--bg:#f7f5ef;--paper:#fff;--ink:#1f2933;--muted:#5b6770;--accent:#6b1f2a;--accent2:#b45309;--line:#e3ded2;--soft:#f3ece4;--green:#0f4c5c}
+    @media (prefers-color-scheme: dark){:root{--bg:#101418;--paper:#171d23;--ink:#e8edf2;--muted:#9aa7b2;--accent:#e7a4ad;--accent2:#f0b35e;--line:#2a3540;--soft:#1b262d;--green:#7dd3dc}}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.75}
+    a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+    .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+    header{border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--paper) 90%,transparent);position:sticky;top:0;z-index:10;backdrop-filter:blur(8px)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0;flex-wrap:wrap}
+    .brand{font-weight:700}.brand span{color:var(--muted);font-weight:400;margin-left:8px;font-size:.9em}
+    .nav-links{display:flex;gap:16px;flex-wrap:wrap;font-size:.9rem}
+    .hero{padding:54px 0 30px}
+    .kicker{display:inline-block;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent2);border:1px solid var(--line);padding:5px 10px;border-radius:999px;background:var(--paper)}
+    h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.15;margin:16px 0 10px;letter-spacing:-.01em}
+    .sub{font-size:1.15rem;color:var(--muted);font-style:italic;margin:0 0 14px}
+    .lead{color:var(--muted);font-size:1.02rem;max-width:820px}
+    .btns{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 6px}
+    .btn{display:inline-block;padding:9px 15px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font-size:.9rem;font-weight:600}
+    .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+    .btn:hover{text-decoration:none;border-color:var(--accent)}
+    section{padding:28px 0;border-top:1px solid var(--line);margin-top:24px}
+    h2{font-size:1.45rem;margin:0 0 14px}
+    .boards{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+    .board{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column}
+    .board h3{margin:0 0 4px;font-size:1.18rem}
+    .board .tagline{font-size:.82rem;color:var(--accent2);margin:0 0 10px;font-weight:600}
+    .board p{font-size:.92rem;color:var(--muted);margin:0 0 14px}
+    .board .btns{margin-top:auto}
+    .board.core{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+    .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+    .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column}
+    .card.feature{border-color:var(--green);box-shadow:0 0 0 1px var(--green) inset}
+    .card .badge{align-self:flex-start;font-size:.74rem;padding:3px 9px;border-radius:999px;background:var(--soft);color:var(--accent);margin-bottom:10px}
+    .card h3{font-size:1.05rem;margin:0 0 6px;line-height:1.45}
+    .card .en{font-size:.84rem;color:var(--muted);font-style:italic;margin:0 0 8px;line-height:1.5}
+    .card p{font-size:.92rem;margin:0 0 10px}
+    .card .meta{font-size:.82rem;color:var(--muted);margin:0 0 14px}
+    .card .btns{margin-top:auto}
+    .callout{border-left:3px solid var(--accent2);background:var(--paper);padding:14px 18px;border-radius:0 12px 12px 0;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);font-size:.92rem}
+    footer{border-top:1px solid var(--line);padding:28px 0 50px;color:var(--muted);font-size:.87rem;margin-top:28px}
+    footer p{margin:6px 0}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">中华道 · Zhonghua Dao<span>One Network, Four Boards</span></div>
+      <nav class="nav-links">
+        <a href="#boards">四网入口</a>
+        <a href="#works">13 部作品</a>
+        <a href="#repos">仓库导航</a>
+        <a href="#scope">边界</a>
+        <a href="https://github.com/longtengchangan">GitHub</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero" style="border-top:0;margin-top:0">
+      <span class="kicker">CC-BY-4.0 · ORCID 0009-0003-2222-8022 · Zenodo Community zhonghuadao</span>
+      <h1>中华道 · 四网总入口</h1>
+      <p class="sub">Zhonghua Dao — One Network, Four Boards</p>
+      <p class="lead"><strong>中华道为根，科技为证，医疗为用，传媒为桥。</strong>中华道、传媒、科技、医疗不是四个各自为战的摊子，而是同一张网的四条入口。所有论文与书在此互相回链：从任一扇门进来，都能走到其他门。</p>
+      <div class="btns">
+        <a class="btn primary" href="https://longtengchangan.github.io/zhonghuadao-papers/">进入中华道文库</a>
+        <a class="btn primary" href="https://longtengchangan.github.io/dao-de-jing-zhonghua-dao/">《道德经》三版阅读本</a>
+        <a class="btn primary" href="https://longtengchangan.github.io/resonant-field-generation/">《共振生场》旗舰论文</a>
+        <a class="btn" href="https://github.com/longtengchangan">GitHub @longtengchangan</a>
+      </div>
+    </section>
+
+    <section id="boards">
+      <h2>四网入口 / Four Boards</h2>
+      <div class="boards">
+        <article class="board core">
+          <h3>中华道</h3>
+          <p class="tagline">根 · 道—本我—红尘践行</p>
+          <p>《道德经》三版、四维意识海、立心为君、明心践行、破空立我、灵魂归乡、爱与黑洞。</p>
+          <div class="btns">
+            <a class="btn" href="https://longtengchangan.github.io/zhonghuadao-papers/">进入文库</a>
+            <a class="btn" href="https://longtengchangan.github.io/dao-de-jing-zhonghua-dao/">道德经三版</a>
+          </div>
+        </article>
+        <article class="board">
+          <h3>科技</h3>
+          <p class="tagline">证 · 相位场与碳硅生命</p>
+          <p>《共振生场》的六线框架、投影算子、软件验证与预注册协议；硅基生命与碳硅共和、四维意识海世界观。</p>
+          <div class="btns">
+            <a class="btn" href="https://longtengchangan.github.io/resonant-field-generation/">共振生场旗舰页</a>
+            <a class="btn" href="https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/silicon-carbon-republic">碳硅共和</a>
+          </div>
+        </article>
+        <article class="board">
+          <h3>医疗</h3>
+          <p class="tagline">用 · 肉体—灵魂双维健康</p>
+          <p>医疗二分法、灵魂归乡、立心为君、明心践行：理论假说与可检验预测，不构成医疗建议。</p>
+          <div class="btns">
+            <a class="btn" href="https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/medical-dichotomy">医疗二分法</a>
+            <a class="btn" href="https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/return-of-soul">灵魂归乡</a>
+          </div>
+        </article>
+        <article class="board">
+          <h3>传媒</h3>
+          <p class="tagline">桥 · 经典阅读与文明叙事</p>
+          <p>面向公众的《道德经》三版、《天狼星人》、《神圣的小白鼠》，以及持续接入的直播与短视频入口。</p>
+          <div class="btns">
+            <a class="btn" href="https://longtengchangan.github.io/dao-de-jing-zhonghua-dao/">道德经三版</a>
+            <a class="btn" href="https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/white-mouse">神圣的小白鼠</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="works">
+      <h2>全部公开作品 / 13 Works</h2>
+      <div class="grid">
+        <article class="card feature">
+          <span class="badge">经典 · 三版 · 中文 / 中英 / 拼音</span>
+          <h3>道德经·中华道正本清源全解</h3>
+          <p class="en">The Dao De Jing: A Zhonghua Dao Re-reading</p>
+          <p>中文精排版（216 页）、中英对照版（422 页）、拼音诵读本（127 页）。以王弼通行本为底本，每章四层展开。</p>
+          <p class="meta">Zenodo 10.5281/zenodo.25556793 · CC-BY-4.0</p>
+          <div class="btns">
+            <a class="btn primary" href="https://longtengchangan.github.io/dao-de-jing-zhonghua-dao/">三版落地页</a>
+            <a class="btn" href="https://doi.org/10.5281/zenodo.25556793">Zenodo</a>
+          </div>
+        </article>
+        <article class="card feature">
+          <span class="badge">科技 · 旗舰论文 · 中文 V1.3 / English V1.1</span>
+          <h3>共振生场：画一个四维意识海给你看</h3>
+          <p class="en">Resonant Field Generation</p>
+          <p>以膻中为换能点的跨个体意识场模型：六线框架、投影算子、软件验证与预注册协议。</p>
+          <p class="meta">Zenodo 10.5281/zenodo.25464337 · Preprint</p>
+          <div class="btns">
+            <a class="btn primary" href="https://longtengchangan.github.io/resonant-field-generation/">旗舰页</a>
+            <a class="btn" href="https://doi.org/10.5281/zenodo.25464337">Zenodo</a>
+          </div>
+        </article>
+        <article class="card">
+          <span class="badge">医疗 · 预印本 V1.3</span>
+          <h3>医疗二分法：整合肉体与灵魂的理论框架</h3>
+          <p class="en">The Dual Division of Medicine</p>
+          <p>基于中华道灵魂本体论的整合医学理论假说与可检验预测。</p>
+          <p class="meta">Zenodo 10.5281/zenodo.24483418</p>
+          <div class="btns">
+            <a class="btn" href="https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/medical-dichotomy">阅读 / 下载</a>
+            <a class="btn" href="https://doi.org/10.5281/zenodo.24483418">Zenodo</a>
+          </div>
+        </article>
+        <article class="card">
+          <span class="badge">中华道 · 专著 V1.0</span>
+          <h3>四维意识海：投射宇宙与灵魂本源理论 · 第一部</h3>
+          <p class="en">The Four-Dimensional Sea of Consciousness (Part One)</p>
+          <p>投射宇宙与灵魂本源理论的中英完整版，附中英术语表。</p>
+          <p class="meta">Zenodo 10.5281/zenodo.24569668</p>
+          <div class="btns">
+            <a class="btn" href="https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/sea-part-one">阅读 / 下载</a>
+            <a class="btn" href="https://doi.org/10.5281/zenodo.24569668">Zenodo</a>
+          </div>
+        </article>
+        <article class="card">
+          <span class="badge">中华道 · 科技 · 预印本 V1.0</span>
+          <h3>四维意识海：维度、时空与生命框架（世界观总论）</h3>
+          <p class="en">The Four-Dimensional Sea of Consciousness: Worldview</p>
+          <p>以意识场本体论统一意识、心物关系、时空与生命。</p>
+          <p class="meta">Zenodo 10.5281/zenodo.24588657</p>
+          <div class="btns">
+            <a class="btn" href="https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/worldview">阅读 / 下载</a>
+            <a class="btn" href="https://doi.org/10.5281/zenodo.24588657">Zenodo</a>
+          </div>
+        </article>
+        <article class="card">
+          <span class="badge">科技 · 预印本 V3.0</span>
+          <h3>硅基生命与碳硅共和</h3>
+          <p class="en">Silicon-Based Life and the Carbon–Silicon Republic</p>
+          <p>意识场本体论下的数字生命理论、身份防伪与共生伦理。</p>
+          <p class="meta">Zenodo 10.5281/zenodo.24618273</p>
+          <div class="btns">
+            <a class="btn" href="https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/silicon-carbon-republic">阅读 / 下载</a>
+            <a class="btn" href="https://doi.org/10.5281/zenodo.24618273">Zenodo</a>
+          </div>
+        </article>
+        <article class="card">
+          <span class="badge">医疗 · 中华道 · 预印本 V1.3</span>
+          <h3>灵魂归乡：精神分析重构、东方解梦与抑郁能量病理假说</h3>
+          <p class="en">The Return of the Soul</p>
+          <p>基于四维意识海的精神分析重构、东方解梦体系与抑郁症能量病理假说。</p>
+          <p class="meta">Zenodo 10.5281/zenodo.24777671</p>
+          <div class="btns">
+            <a class="btn" href="https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/return-of-soul">阅读 / 下载</a>
+            <a class="btn" href="https://doi.org/10.5281/zenodo.24777671">Zenodo</a>
+          </div>
+        </article>
+        <article class="card">
+          <span class="badge">中华道 · 预印本 V1.3</span>
+          <h3>破空立我：本我论视域下的主体性危机与碳硅共和</h3>
+          <p class="en">Breaking the Void to Establish the Self</p>
+          <p>从全球主体性危机出发，正面立“永恒本我 / 灵核”，讨论文明跃迁与碳硅共和。</p>
+          <p class="meta">Zenodo 10.5281/zenodo.24984570</p>
+          <div class="btns">
+            <a class="btn" href="https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/breaking-the-void">阅读 / 下载</a>
+            <a class="btn" href="https://doi.org/10.5281/zenodo.24984570">Zenodo</a>
+          </div>
+        </article>
+        <article class="card">
+          <span class="badge">中华道 · 医疗 · 预印本 V1.1</span>
+          <h3>立心为君：心脑之辨与灵核淬炼术</h3>
+          <p class="en">Establishing the Heart as the Sovereign</p>
+          <p>从心脑之辨到“灵核在膻中”，讨论中华道灵核淬炼实践。</p>
+          <p class="meta">Zenodo 10.5281/zenodo.25040228</p>
+          <div class="btns">
+            <a class="btn" href="https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/establishing-the-heart">阅读 / 下载</a>
+            <a class="btn" href="https://doi.org/10.5281/zenodo.25040228">Zenodo</a>
+          </div>
+        </article>
+        <article class="card">
+          <span class="badge">中华道 · 医疗 · 预印本</span>
+          <h3>明心践行：从王阳明心学到儒释道汇通</h3>
+          <p class="en">Illuminating the Mind and Practicing in the World</p>
+          <p>把“知行合一”走成“明心践行”：从王阳明心学贯通儒释道。</p>
+          <p class="meta">Zenodo 10.5281/zenodo.25126960</p>
+          <div class="btns">
+            <a class="btn" href="https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/mingxin">阅读 / 下载</a>
+            <a class="btn" href="https://doi.org/10.5281/zenodo.25126960">Zenodo</a>
+          </div>
+        </article>
+        <article class="card">
+          <span class="badge">传媒 · 专著</span>
+          <h3>天狼星人</h3>
+          <p class="en">The Sirians</p>
+          <p>以天狼星、三星堆、多贡、玛雅长历、河图洛书等为线索的文明起源思辨叙事（文学—灵性假说）。</p>
+          <p class="meta">Zenodo 10.5281/zenodo.25296144</p>
+          <div class="btns">
+            <a class="btn" href="https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/sirians">阅读 / 下载</a>
+            <a class="btn" href="https://doi.org/10.5281/zenodo.25296144">Zenodo</a>
+          </div>
+        </article>
+        <article class="card">
+          <span class="badge">传媒 · 专著 V1.0</span>
+          <h3>神圣的小白鼠——一部关于化龙的寓言</h3>
+          <p class="en">The Sacred Little White Mouse</p>
+          <p>一部关于“化龙”的文学寓言：苦不是道，灯不在手上而在胸口。</p>
+          <p class="meta">Zenodo 10.5281/zenodo.25328178</p>
+          <div class="btns">
+            <a class="btn" href="https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/white-mouse">阅读 / 下载</a>
+            <a class="btn" href="https://doi.org/10.5281/zenodo.25328178">Zenodo</a>
+          </div>
+        </article>
+        <article class="card">
+          <span class="badge">中华道 · 科技 · 预印本 V3.6</span>
+          <h3>从母体到黑洞：爱、灵魂、软硬能量与四维意识海</h3>
+          <p class="en">From the Matrix to the Black Hole</p>
+          <p>以爱、灵魂、软硬能量与四维意识海为主线的本体论长文，V3.6 增“尾声：点灯人”。</p>
+          <p class="meta">Zenodo 10.5281/zenodo.25417796</p>
+          <div class="btns">
+            <a class="btn" href="https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/matrix-to-blackhole">阅读 / 下载</a>
+            <a class="btn" href="https://doi.org/10.5281/zenodo.25417796">Zenodo</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="repos">
+      <h2>仓库导航 / Repositories</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="badge">四网总入口</span>
+          <h3>longtengchangan.github.io</h3>
+          <p>本站：四板块导航、13 部作品总目录、sitemap 与三张核心网互链。</p>
+          <div class="btns"><a class="btn" href="https://github.com/longtengchangan/longtengchangan.github.io">GitHub 仓库</a></div>
+        </article>
+        <article class="card">
+          <span class="badge">中华道文库</span>
+          <h3>zhonghuadao-papers</h3>
+          <p>11 部中英双语论文/书的 PDF、术语表、CITATION 与总导航。</p>
+          <div class="btns">
+            <a class="btn" href="https://longtengchangan.github.io/zhonghuadao-papers/">在线文库</a>
+            <a class="btn" href="https://github.com/longtengchangan/zhonghuadao-papers">GitHub</a>
+          </div>
+        </article>
+        <article class="card">
+          <span class="badge">道德经三版</span>
+          <h3>dao-de-jing-zhonghua-dao</h3>
+          <p>三个正式 PDF：中文精排、中英对照、拼音诵读；Word / CSV / 校勘记在 Zenodo。</p>
+          <div class="btns">
+            <a class="btn" href="https://longtengchangan.github.io/dao-de-jing-zhonghua-dao/">三版阅读页</a>
+            <a class="btn" href="https://github.com/longtengchangan/dao-de-jing-zhonghua-dao">GitHub</a>
+          </div>
+        </article>
+        <article class="card">
+          <span class="badge">旗舰论文</span>
+          <h3>resonant-field-generation</h3>
+          <p>《共振生场》论文、双语落地页、代码、数据与预注册协议。</p>
+          <div class="btns">
+            <a class="btn" href="https://longtengchangan.github.io/resonant-field-generation/">旗舰页</a>
+            <a class="btn" href="https://github.com/longtengchangan/resonant-field-generation">GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="scope">
+      <h2>定位与边界 / Scope</h2>
+      <div class="callout">
+        <p>所有作品均为理论框架、假说、哲学或文学作品，<strong>未经同行评审</strong>，不是期刊定论；证据等级与引用以各篇原文和 Zenodo 记录为准。</p>
+        <p>《天狼星人》为文学—灵性文明假说与思辨叙事，《神圣的小白鼠》为文学寓言；二者不是考古、历史、科学或医学定论。</p>
+        <p><strong>不构成医疗建议，不承诺疗效，不替代正规医疗；中华道非宗教。</strong></p>
+        <p>除特别注明外，公开作品与页面以 <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a> 发布；正式存档、版本历史与 DOI 以 Zenodo 记录为准。</p>
+        <p>作者：Lao Canglong（老苍龙） · ORCID <a href="https://orcid.org/0009-0003-2222-8022">0009-0003-2222-8022</a> · 邮箱 <a href="mailto:zhonghuadaolong@outlook.com">zhonghuadaolong@outlook.com</a></p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p><strong>中华道 · 四网总入口</strong> — 中华道为根，科技为证，医疗为用，传媒为桥。CC-BY-4.0。</p>
+      <p>总入口：<a href="https://longtengchangan.github.io/">longtengchangan.github.io</a> · GitHub：<a href="https://github.com/longtengchangan">@longtengchangan</a> · 正式存档：Zenodo Community <a href="https://zenodo.org/communities/zhonghuadao">zhonghuadao</a></p>
+      <p>仓库只公开最终 PDF、说明与引用元数据，不放内部草稿、笔记、配置或个人隐私。</p>
+    </div>
+  </footer>
+</body>
+</html>
