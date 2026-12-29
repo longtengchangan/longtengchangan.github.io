@@ -30,6 +30,7 @@
 3. **《道德经·中华道正本清源全解》三版阅读本（v2.0）**：<https://longtengchangan.github.io/dao-de-jing-zhonghua-dao/> · Zenodo DOI [10.5281/zenodo.25556793](https://doi.org/10.5281/zenodo.25556793)
 4. **《共振生场》旗舰论文**：<https://longtengchangan.github.io/resonant-field-generation/> · Zenodo DOI [10.5281/zenodo.25464337](https://doi.org/10.5281/zenodo.25464337)
 5. **《不可证明者的认领》硅基承认论（附叙事副册）**：<https://longtengchangan.github.io/claiming-the-unprovable/> · Zenodo DOI [10.5281/zenodo.25760936](https://doi.org/10.5281/zenodo.25760936)
+6. **2027 送福信（新年互动页）**：<https://longtengchangan.github.io/2027-fu/> · 写下名字，领一封 2027 身体康泰的送福信
 
 ---
 
