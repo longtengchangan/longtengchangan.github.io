@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>2027 · 中华道送福信</title>
+  <meta name="description" content="中华道 2027 送福信：写下你的名字或抖音昵称，领一封写给你的 2027 祝福信。只送身体康泰、平安顺遂。名字只留在你的手机里，不上传、不记录。">
+  <meta name="robots" content="index,follow">
+  <meta name="author" content="中华道 · Zhonghua Dao">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="2027 · 中华道送福信">
+  <meta property="og:description" content="刷到就是缘分。写下你的名字，领一封 2027 送福信：愿你身体康泰，平安顺遂。">
+  <meta property="og:url" content="https://longtengchangan.github.io/2027-fu/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f7f1e6">
+  <link rel="canonical" href="https://longtengchangan.github.io/2027-fu/">
+  <style>
+    :root{
+      --bg:#f7f1e6; --paper:#fffdf7; --ink:#2a211c; --muted:#7a6a5e;
+      --red:#9b2226; --red-soft:#c1121f; --gold:#b9893a; --line:#e7dcc9;
+    }
+    *{box-sizing:border-box}
+    html,body{min-height:100%}
+    body{
+      margin:0; color:var(--ink);
+      font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+      background:
+        radial-gradient(1200px 600px at 50% -10%, #fff7e8 0%, rgba(255,247,232,0) 70%),
+        radial-gradient(800px 500px at 100% 100%, #f3e3cf 0%, rgba(243,227,207,0) 70%),
+        var(--bg);
+      line-height:1.85;
+      overflow-x:hidden;
+    }
+    .glow{position:fixed; border-radius:50%; filter:blur(28px); opacity:.35; pointer-events:none; z-index:0; animation:float 9s ease-in-out infinite}
+    .glow.g1{width:180px; height:180px; left:-60px; top:12%; background:#f4c97a}
+    .glow.g2{width:220px; height:220px; right:-90px; bottom:8%; background:#f1b3a1; animation-delay:-3s}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
+    .wrap{position:relative; z-index:1; max-width:620px; margin:0 auto; padding:34px 20px 46px}
+    .top{display:flex; align-items:center; justify-content:space-between; gap:12px; font-size:.82rem; color:var(--muted)}
+    .brand{letter-spacing:.14em; font-weight:700; color:var(--red)}
+    .top a{color:var(--muted); text-decoration:none}
+    .hero{text-align:center; padding:26px 0 10px}
+    .kicker{display:inline-block; font-size:.76rem; letter-spacing:.22em; color:var(--gold); border:1px solid var(--line); padding:4px 12px; border-radius:999px; background:rgba(255,253,247,.7)}
+    h1{font-size:clamp(2.1rem,8vw,3.1rem); line-height:1.2; margin:14px 0 6px; letter-spacing:.06em; font-weight:800}
+    h1 .yr{color:var(--red)}
+    .sub{color:var(--muted); font-size:.98rem; margin:0}
+    .form{margin:24px auto 6px; display:flex; gap:10px; flex-wrap:wrap; justify-content:center}
+    .name-input{
+      flex:1 1 230px; max-width:360px; padding:14px 16px; font-size:1.05rem; color:var(--ink);
+      background:var(--paper); border:1px solid var(--line); border-radius:14px; outline:none;
+      box-shadow:0 6px 20px rgba(120,80,40,.06);
+    }
+    .name-input:focus{border-color:var(--red); box-shadow:0 0 0 3px rgba(155,34,38,.10)}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:6px; cursor:pointer;
+      border-radius:14px; padding:14px 20px; font-size:1rem; font-weight:700; border:1px solid transparent;
+      text-decoration:none; user-select:none;
+    }
+    .btn.primary{background:var(--red); color:#fff; box-shadow:0 10px 24px rgba(155,34,38,.22)}
+    .btn.primary:active{transform:translateY(1px)}
+    .btn.ghost{background:var(--paper); color:var(--red); border-color:var(--line)}
+    .hint{text-align:center; font-size:.8rem; color:var(--muted); margin:10px 0 0}
+    .letter-wrap{margin-top:26px}
+    .letter{
+      position:relative; background:var(--paper); border:1px solid var(--line); border-radius:20px;
+      padding:34px 26px 26px; box-shadow:0 24px 60px rgba(120,80,40,.12);
+      opacity:0; transform:translateY(14px) scale(.985); transition:opacity .45s ease, transform .45s ease;
+    }
+    .letter.show{opacity:1; transform:none}
+    .letter::before{content:""; position:absolute; inset:10px; border:1px solid rgba(185,137,58,.30); border-radius:13px; pointer-events:none}
+    .seal{
+      position:absolute; right:22px; top:20px; width:52px; height:52px; border-radius:10px;
+      background:var(--red); color:#fff; display:flex; align-items:center; justify-content:center;
+      font-size:1.35rem; font-weight:800; letter-spacing:0; box-shadow:0 8px 18px rgba(155,34,38,.25);
+      transform:rotate(3deg);
+    }
+    .to{font-size:1.3rem; font-weight:800; margin:0 58px 14px 0; line-height:1.5; word-break:break-word}
+    .to .name{color:var(--red)}
+    .fortune-tag{display:inline-block; font-size:.78rem; color:var(--red); background:#f7e8e6; border-radius:999px; padding:3px 12px; margin-bottom:12px; letter-spacing:.08em}
+    .body-lines{margin:0; padding:0; list-style:none; font-size:1.08rem; letter-spacing:.02em}
+    .body-lines li{margin:8px 0}
+    .sign{margin:20px 0 0; text-align:right; color:var(--muted); font-size:.92rem}
+    .sign strong{color:var(--red)}
+    .actions{display:flex; gap:10px; flex-wrap:wrap; margin-top:18px}
+    .actions .btn{flex:1 1 130px; padding:12px 14px; font-size:.92rem}
+    .placeholder{
+      text-align:center; color:var(--muted); border:1px dashed var(--line); border-radius:20px;
+      padding:34px 20px; background:rgba(255,253,247,.55); font-size:.95rem;
+    }
+    .placeholder strong{color:var(--red)}
+    .note{text-align:center; font-size:.78rem; color:var(--muted); margin:18px 0 0; line-height:1.7}
+    .qr{margin-top:26px; text-align:center; color:var(--muted); font-size:.8rem}
+    .qr img{width:118px; height:118px; border-radius:12px; background:#fff; padding:6px; border:1px solid var(--line); display:block; margin:8px auto 6px}
+    footer{margin-top:34px; text-align:center; color:var(--muted); font-size:.78rem; line-height:1.8}
+    footer a{color:var(--red); text-decoration:none}
+    .divider{height:1px; background:var(--line); margin:26px 0 0}
+  </style>
+</head>
+<body>
+  <div class="glow g1" aria-hidden="true"></div>
+  <div class="glow g2" aria-hidden="true"></div>
+  <main class="wrap">
+    <div class="top">
+      <span class="brand">中华道 · ZHONGHUA DAO</span>
+      <a href="https://longtengchangan.github.io/">四网总入口 →</a>
+    </div>
+
+    <section class="hero">
+      <span class="kicker">2027 · 送福信</span>
+      <h1><span class="yr">2027</span> · 给你的一封信</h1>
+      <p class="sub">刷到就是缘分。写下你的名字，领一份中华道给你的新年祝福。</p>
+    </section>
+
+    <form class="form" id="nameForm" autocomplete="off">
+      <input class="name-input" id="nameInput" name="name" maxlength="16" placeholder="输入你的名字 / 抖音昵称" aria-label="你的名字或昵称" inputmode="text">
+      <button class="btn primary" type="submit">领取我的送福信</button>
+    </form>
+    <p class="hint">名字只留在你的手机里，不上传、不记录。</p>
+
+    <section class="letter-wrap" id="letterWrap" hidden>
+      <article class="letter" id="letter" aria-live="polite">
+        <div class="seal" aria-hidden="true">福</div>
+        <p class="to">致 <span class="name" id="letterName"></span>：</p>
+        <span class="fortune-tag" id="fortuneTag"></span>
+        <ul class="body-lines" id="letterBody"></ul>
+        <p class="sign"><strong>中华道</strong> · 2027 送福</p>
+      </article>
+      <div class="actions">
+        <button class="btn ghost" id="againBtn" type="button">换一封</button>
+        <button class="btn ghost" id="copyBtn" type="button">复制这封信</button>
+        <button class="btn ghost" id="resetBtn" type="button">写另一个名字</button>
+      </div>
+    </section>
+
+    <section class="placeholder" id="placeholder">
+      <p style="margin:0 0 6px">你的名字，会出现在这里。</p>
+      <p style="margin:0"><strong>2027，身体康泰，平安顺遂。</strong></p>
+    </section>
+
+    <div class="qr">
+      <img src="qr.png" alt="扫码打开中华道 2027 送福信" loading="lazy">
+      <div>扫码打开 · 转给家人朋友</div>
+    </div>
+
+    <p class="note">这是一份祝福，不构成医疗建议；身体不适请及时就医。<br>只送福，不谈钱——钱财的事，归财神爷管。</p>
+
+    <div class="divider"></div>
+    <footer>
+      <p><strong>中华道 · 2027 送福信</strong><br>
+      四网总入口：<a href="https://longtengchangan.github.io/">longtengchangan.github.io</a></p>
+      <p>静下来的时候，可以把意念轻轻放在胸口。</p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var BLESSINGS = [
+        {
+          tag: "今日福签 · 康泰",
+          lines: [
+            "愿你身体康泰，气血和顺；",
+            "睡得沉，吃得香，走得稳；",
+            "心里有根，遇事不慌；",
+            "所念之人平安，所行之路开阔。"
+          ]
+        },
+        {
+          tag: "今日福签 · 安眠",
+          lines: [
+            "愿你夜里睡得安稳，白天神清气爽；",
+            "心头不压事，眉间不锁愁；",
+            "气息匀，心气平；",
+            "一身轻，一路稳。"
+          ]
+        },
+        {
+          tag: "今日福签 · 顺气",
+          lines: [
+            "愿你气息顺、心气平；",
+            "忙时不乱，闲时不空；",
+            "把肩放松，把心放稳；",
+            "2027，身体康泰，平安顺遂。"
+          ]
+        },
+        {
+          tag: "今日福签 · 护心",
+          lines: [
+            "愿你胸口常暖，眼里有光；",
+            "少忧少虑，多喜多笑；",
+            "静下来时，把意念轻轻放在胸口；",
+            "愿你和家人，一年安暖。"
+          ]
+        },
+        {
+          tag: "今日福签 · 长养",
+          lines: [
+            "愿你好好吃饭，好好睡觉，好好走路；",
+            "把心放在胸口，把日子过在当下；",
+            "春来有生气，冬来有暖意；",
+            "2027，身体康泰，平安自在。"
+          ]
+        }
+      ];
+
+      var currentName = "";
+      var currentIndex = -1;
+      var nameForm = document.getElementById("nameForm");
+      var nameInput = document.getElementById("nameInput");
+      var letterWrap = document.getElementById("letterWrap");
+      var letter = document.getElementById("letter");
+      var letterName = document.getElementById("letterName");
+      var fortuneTag = document.getElementById("fortuneTag");
+      var letterBody = document.getElementById("letterBody");
+      var placeholder = document.getElementById("placeholder");
+      var againBtn = document.getElementById("againBtn");
+      var copyBtn = document.getElementById("copyBtn");
+      var resetBtn = document.getElementById("resetBtn");
+
+      function pickIndex(avoid) {
+        var idx = Math.floor(Math.random() * BLESSINGS.length);
+        if (BLESSINGS.length > 1 && idx === avoid) {
+          idx = (idx + 1) % BLESSINGS.length;
+        }
+        return idx;
+      }
+
+      function render(name, index) {
+        currentName = name;
+        currentIndex = index == null ? pickIndex(-1) : index;
+        var b = BLESSINGS[currentIndex];
+        letterName.textContent = name;
+        fortuneTag.textContent = b.tag;
+        letterBody.innerHTML = "";
+        b.lines.forEach(function (line) {
+          var li = document.createElement("li");
+          li.textContent = line;
+          letterBody.appendChild(li);
+        });
+        placeholder.hidden = true;
+        letterWrap.hidden = false;
+        requestAnimationFrame(function () {
+          letter.classList.add("show");
+        });
+        if (window.history && history.replaceState) {
+          var url = new URL(window.location.href);
+          url.searchParams.set("name", name);
+          history.replaceState(null, "", url.toString());
+        }
+      }
+
+      function submitName() {
+        var name = (nameInput.value || "").trim().replace(/\s+/g, " ").slice(0, 16);
+        if (!name) {
+          nameInput.focus();
+          nameInput.placeholder = "先写上你的名字或昵称";
+          return;
+        }
+        render(name, pickIndex(-1));
+        letterWrap.scrollIntoView({behavior: "smooth", block: "center"});
+      }
+
+      nameForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        submitName();
+      });
+
+      againBtn.addEventListener("click", function () {
+        if (!currentName) return;
+        letter.classList.remove("show");
+        setTimeout(function () {
+          render(currentName, pickIndex(currentIndex));
+        }, 160);
+      });
+
+      copyBtn.addEventListener("click", function () {
+        if (!currentName) return;
+        var b = BLESSINGS[currentIndex];
+        var text = "致 " + currentName + "：\n" + b.lines.join("\n") + "\n\n—— 中华道 · 2027 送福";
+        var done = function () {
+          copyBtn.textContent = "已复制";
+          setTimeout(function () { copyBtn.textContent = "复制这封信"; }, 1600);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done).catch(function () { fallbackCopy(text, done); });
+        } else {
+          fallbackCopy(text, done);
+        }
+      });
+
+      function fallbackCopy(text, done) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); done(); } catch (err) {}
+        document.body.removeChild(ta);
+      }
+
+      resetBtn.addEventListener("click", function () {
+        letter.classList.remove("show");
+        letterWrap.hidden = true;
+        placeholder.hidden = false;
+        nameInput.value = "";
+        currentName = "";
+        currentIndex = -1;
+        if (window.history && history.replaceState) {
+          var url = new URL(window.location.href);
+          url.searchParams.delete("name");
+          history.replaceState(null, "", url.toString());
+        }
+        nameInput.focus();
+        window.scrollTo({top: 0, behavior: "smooth"});
+      });
+
+      var params = new URLSearchParams(window.location.search);
+      var prefill = (params.get("name") || params.get("n") || "").trim().slice(0, 16);
+      if (prefill) {
+        nameInput.value = prefill;
+        render(prefill, pickIndex(-1));
+      }
+    })();
+  </script>
+</body>
+</html>
