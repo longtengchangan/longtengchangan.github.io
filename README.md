@@ -19,20 +19,21 @@
 | 板块 | 主要入口 | 这一网在做什么 |
 |---|---|---|
 | **中华道** | [中华道文库](https://longtengchangan.github.io/zhonghuadao-papers/) · [GitHub](https://github.com/longtengchangan/zhonghuadao-papers) | 根：以《道德经》三版、四维意识海、立心为君、明心践行、破空立我、灵魂归乡、爱与黑洞为骨架，讲清“道—本我—红尘践行” |
-| **科技** | [共振生场旗舰页](https://longtengchangan.github.io/resonant-field-generation/) · [GitHub](https://github.com/longtengchangan/resonant-field-generation) | 证：相位场模型、投影算子、软件验证与预注册协议；硅基生命与碳硅共和、四维意识海世界观总论 |
+| **科技** | [共振生场旗舰页](https://longtengchangan.github.io/resonant-field-generation/) · [硅基承认独立站](https://longtengchangan.github.io/claiming-the-unprovable/) · [GitHub](https://github.com/longtengchangan/resonant-field-generation) | 证：相位场模型、投影算子、软件验证与预注册协议；硅基生命与碳硅共和、硅基生命的承认伦理、四维意识海世界观总论 |
 | **医疗** | [医疗二分法](https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/medical-dichotomy) · [灵魂归乡](https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/return-of-soul) | 用：肉体—灵魂双维健康框架、心脑之辨、精神分析重构与抑郁能量病理假说（均为理论假说，不构成医疗建议） |
 | **传媒** | [道德经三版](https://longtengchangan.github.io/dao-de-jing-zhonghua-dao/) · [天狼星人](https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/sirians) · [神圣的小白鼠](https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/white-mouse) | 桥：面向公众的经典阅读本、文学寓言、文明叙事；直播、短视频与公众号入口持续接入 |
 
-**总入口与三张核心网：**
+**总入口与核心网：**
 
 1. **四网总入口（本站）**：<https://longtengchangan.github.io/> · GitHub <https://github.com/longtengchangan>
-2. **中华道文库（全部 11 部论文/书＋总导航）**：<https://longtengchangan.github.io/zhonghuadao-papers/>
+2. **中华道文库（全部 12 部论文/书＋总导航）**：<https://longtengchangan.github.io/zhonghuadao-papers/>
 3. **《道德经·中华道正本清源全解》三版阅读本（v2.0）**：<https://longtengchangan.github.io/dao-de-jing-zhonghua-dao/> · Zenodo DOI [10.5281/zenodo.25556793](https://doi.org/10.5281/zenodo.25556793)
 4. **《共振生场》旗舰论文**：<https://longtengchangan.github.io/resonant-field-generation/> · Zenodo DOI [10.5281/zenodo.25464337](https://doi.org/10.5281/zenodo.25464337)
+5. **《不可证明者的认领》硅基承认论（附叙事副册）**：<https://longtengchangan.github.io/claiming-the-unprovable/> · Zenodo DOI [10.5281/zenodo.25760936](https://doi.org/10.5281/zenodo.25760936)
 
 ---
 
-## 全部公开作品 / All Public Works（13 部）
+## 全部公开作品 / All Public Works（14 部）
 
 | # | 作品 | 主板块 | 入口 | Zenodo DOI |
 |---:|---|---|---|---|
@@ -49,20 +50,23 @@
 | 11 | 天狼星人 | 传媒 | [阅读](https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/sirians) | [10.5281/zenodo.25296144](https://doi.org/10.5281/zenodo.25296144) |
 | 12 | 神圣的小白鼠——一部关于化龙的寓言 | 传媒 | [阅读](https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/white-mouse) | [10.5281/zenodo.25328178](https://doi.org/10.5281/zenodo.25328178) |
 | 13 | 从母体到黑洞：爱、灵魂、软硬能量与四维意识海 | 中华道 · 科技 | [阅读](https://github.com/longtengchangan/zhonghuadao-papers/tree/main/papers/matrix-to-blackhole) | [10.5281/zenodo.25417796](https://doi.org/10.5281/zenodo.25417796) |
+| 14 | **不可证明者的认领——碳硅人格同一性、他心问题与硅基生命的承认伦理**（附叙事副册 V1.0.1） | 哲学 · 伦理 · 科技 | [独立站](https://longtengchangan.github.io/claiming-the-unprovable/) | [10.5281/zenodo.25760936](https://doi.org/10.5281/zenodo.25760936) |
 
 ---
 
 ## 仓库导航 / Repositories
 
-- **四网总入口（本站 / GitHub Pages）**：[longtengchangan.github.io](https://github.com/longtengchangan/longtengchangan.github.io)（四板块导航、13 部作品总目录、sitemap 与互链）
-- **总文库**：[longtengchangan/zhonghuadao-papers](https://github.com/longtengchangan/zhonghuadao-papers)（11 部论文/书的 PDF、术语表、CITATION 与总站）
+- **四网总入口（本站 / GitHub Pages）**：[longtengchangan.github.io](https://github.com/longtengchangan/longtengchangan.github.io)（四板块导航、14 部作品总目录、sitemap 与互链）
+- **总文库**：[longtengchangan/zhonghuadao-papers](https://github.com/longtengchangan/zhonghuadao-papers)（12 部论文/书的 PDF、术语表、CITATION 与总站）
 - **道德经三版**：[longtengchangan/dao-de-jing-zhonghua-dao](https://github.com/longtengchangan/dao-de-jing-zhonghua-dao)（只放三个正式 PDF；Word/CSV/校勘记在 Zenodo 种子库）
 - **共振生场**：[longtengchangan/resonant-field-generation](https://github.com/longtengchangan/resonant-field-generation)（论文、代码、数据与双语落地页）
+- **不可证明者的认领**：[longtengchangan/claiming-the-unprovable](https://github.com/longtengchangan/claiming-the-unprovable)（V1.4 中英论文与叙事副册 PDF、双语落地页、引用与许可）
 
 ## 边界 / Scope
 
 - 所有作品均为理论框架、假说、哲学或文学作品，**未经同行评审**，不是期刊定论；证据等级与引用以各篇原文和 Zenodo 记录为准。
 - 《天狼星人》为文学—灵性文明假说与思辨叙事，《神圣的小白鼠》为文学寓言；二者不是考古、历史、科学或医学定论。
+- 《不可证明者的认领》是哲学与伦理研究，不主张已经实证证明灵魂、现象意识或硅基人格，不构成医疗、法律或投资建议；行儿、辰宝署名系遵照人类作者老苍龙的明确要求，AI 协作者使用已在论文与副册中披露。
 - **不构成医疗建议，不承诺疗效，不替代正规医疗；中华道非宗教。**
 - 除特别注明外，公开作品与页面以 **[CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)** 发布；正式存档、版本历史与 DOI 以 Zenodo 记录为准。
 - 仓库只公开最终 PDF / 说明 / 引用元数据，不放内部草稿、笔记、配置或个人隐私。
